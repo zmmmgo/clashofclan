@@ -26,6 +26,7 @@ canonical: /upgrade/0382-Air-Bomb
         <UnitImg imgTitle="9 - 10 级" imgSrc="Air_Bomb9.png" />
         <UnitImg imgTitle="11 - 12 级" imgSrc="Air_Bomb11.png" />
         <UnitImg imgTitle="13 级" imgSrc="Air_Bomb13.png" />
+        <UnitImg imgTitle="14 级" imgSrc="Air_Bomb14.png" />
         <UnitImg imgTitle="未重新布置" imgSrc="Air_Bomb_unarmed.png" />
     </UnitImgGroup>
 </Panel>
@@ -86,14 +87,19 @@ const tableExtraInfo = [
 | 9 | 325 | 2M | 1 |  | 14 |
 | 10 | 350 | 3M | 1,12 |  | 15 |
 | 11 | 375 | 5M | 2 |  | 16 |
-| 12 | 400 | 9.5M | 3 |  | 17 |
-| 13 | 425 | 15M | 9 |  | 18 |
+| 12 | 400 | 6.5M | 2,12 |  | 17 |
+| 13 | 425 | 9M | 5 |  | 18 |
+| 14 | 450 | 17.5M | 8,12 |  | 19 |
 
 </UnitTable>
 
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/11/16">
+        <TimelineRow>在 19 本新增 14 级空中炸弹。</TimelineRow>
+        <TimelineRow>12 ~ 13 级空中炸弹的升级时间和升级费用减少。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2026/04/27">
         <TimelineRow>18 本新解锁 1 个空中炸弹（共 8 个）。</TimelineRow>
         <TimelineRow>7 ~ 8、10 ~ 12 级空中炸弹的升级时间减少。</TimelineRow>

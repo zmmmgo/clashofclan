@@ -69,8 +69,8 @@ const tableExtraInfo = [
 |  --- |            ---            |         ---       |  ---  |   ---    |    ---  |   ---   |       ---       |      ---      |
 | 1 | 1 | 8 | 3600 | 4 | \ | \ | N/A | 17 |
 | 2 | 2 | 16 | 3800 | 4 | 22M | 10 | 15 | 17 |
-| 3 | 3 | 24 | 4000 | 5 | 26M | 13,12 | 16 | 18 |
-| 4 | 4 | 32 | 4200 | 5 | 29M | 16 | 16 | 18 |
+| 3 | 3 | 24 | 4000 | 5 | 25M | 13 | 16 | 18 |
+| 4 | 4 | 32 | 4200 | 5 | 28M | 13,12 | 16 | 18 |
 
 </UnitTable>
 
@@ -92,6 +92,9 @@ const tableExtraInfo = [
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/11/16">
+        <TimelineRow>3 ~ 4 级空中战车的升级时间和升级费用减少。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2026/05/26">
         <TimelineRow>所有等级木桶数量减少 1 个。</TimelineRow>
         <TimelineRow>所有等级木桶内的亡灵数量减少 1 个。</TimelineRow>

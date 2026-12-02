@@ -28,16 +28,19 @@ canonical: /upgrade/0385-Skeleton-Trap
         <UnitImg imgTitle="1 - 2 级" imgSrc="Skeleton_Trap1.png" />
         <UnitImg imgTitle="3 - 4 级" imgSrc="Skeleton_Trap3.png" />
         <UnitImg imgTitle="5 级" imgSrc="Skeleton_Trap5.png" />
+        <UnitImg imgTitle="6 级" imgSrc="Skeleton_Trap6.png" />
     </UnitImgGroup>
     <UnitImgGroup title="空中模式" :folder="$frontmatter.imgFolder">
         <UnitImg imgTitle="1 - 2 级" imgSrc="Skeleton_Trap1_Air.png" />
         <UnitImg imgTitle="3 - 4 级" imgSrc="Skeleton_Trap3_Air.png" />
         <UnitImg imgTitle="5 级" imgSrc="Skeleton_Trap5_Air.png" />
+        <UnitImg imgTitle="6 级" imgSrc="Skeleton_Trap6_Air.png" />
     </UnitImgGroup>
     <UnitImgGroup title="未重新布置" :folder="$frontmatter.imgFolder">
         <UnitImg imgTitle="1 - 2 级" imgSrc="Skeleton_Trap1_unarmed.png" />
         <UnitImg imgTitle="3 - 4 级" imgSrc="Skeleton_Trap3_unarmed.png" />
         <UnitImg imgTitle="5 级" imgSrc="Skeleton_Trap5_unarmed.png" />
+        <UnitImg imgTitle="6 级" imgSrc="Skeleton_Trap6_unarmed.png" />
     </UnitImgGroup>
 </Panel>
 
@@ -89,7 +92,8 @@ const tableExtraInfo = [
 | 2 | 3 | 1 | 250k | 0, 5 |  | 8 |
 | 3 | 4 | 1 | 400k | 0, 8 |  | 9 |
 | 4 | 5 | 1 | 1M | 0, 12 |  | 10 |
-| 5 | 5 | 2 | 18M | 7 |  | 18 |
+| 5 | 5 | 2 | 10.5M | 5,12 |  | 18 |
+| 6 | 6 | 2 | 18M | 9 |  | 19 |
 
 </UnitTable>
 </SwitchTabGroup>
@@ -146,6 +150,10 @@ const tableExtraInfo = [
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/11/16">
+        <TimelineRow>在 19 本新增 6 级骷髅陷阱。</TimelineRow>
+        <TimelineRow>5 级骷髅陷阱的升级时间和升级费用减少。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2025/11/17">
         <TimelineRow>18 本推出，并在 18 本新增 5 级骷髅陷阱。</TimelineRow>
     </TimelineItem>

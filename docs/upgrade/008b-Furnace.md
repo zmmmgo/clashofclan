@@ -77,9 +77,9 @@ const tableExtraInfo = [
 | 等级 |最多可生成的<br>小火怪数量| 生命值 | 升级花费|  升级时间  |所需<br>实验室等级|所需<br>大本等级|
 |  --- |          ---           |  ---- |  ----   |    ----   |       ----      |      ----     |
 | 1 | 19 | 1530 | \ | \ | N/A | 15 |
-| 2 | 20 | 1620 | 200k | 9 | 13 | 15 |
-| 3 | 21 | 1710 | 260k | 11 | 14 | 16 |
-| 4 | 22 | 1800 | 320k | 15 | 15 | 17 |
+| 2 | 20 | 1620 | 175k | 8,12 | 13 | 15 |
+| 3 | 21 | 1710 | 200k | 9 | 14 | 16 |
+| 4 | 22 | 1800 | 265k | 11,12 | 15 | 17 |
 
 </UnitTable>
 </SwitchTabGroup>
@@ -137,6 +137,9 @@ const tableExtraInfo = [
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/11/16">
+        <TimelineRow>2 ~ 4 级烈焰熔炉的升级时间和升级费用减少。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2025/10/06">
         <TimelineRow>防守状态下的烈焰熔炉对进攻部队造成的伤害略微降低。</TimelineRow>
     </TimelineItem>

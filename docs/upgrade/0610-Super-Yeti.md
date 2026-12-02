@@ -67,6 +67,7 @@ canonical: /upgrade/0610-Super-Yeti
 |      6      |   495   |   495   |          12          |  6600 |     16    |
 |      7      |   525   |   525   |          13          |  7000 |     17    |
 |      8      |   550   |   550   |          14          |  7400 |     18    |
+|      9      |   560   |   560   |          14          |  7600 |     19    |
 
 </UnitTable>
 
@@ -129,6 +130,7 @@ canonical: /upgrade/0610-Super-Yeti
 |      6      |    88   |         352         |  550  |     16    |
 |      7      |    90   |         360         |  575  |     17    |
 |      8      |    92   |         368         |  590  |     18    |
+|      9      |    94   |         376         |  600  |     19    |
 
 </UnitTable>
 
@@ -139,6 +141,9 @@ canonical: /upgrade/0610-Super-Yeti
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/11/16">
+        <TimelineRow>19 本新增 9 级大雪怪，超级部队的等级也相应更新。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2025/11/17">
         <TimelineRow>18 本推出，并在 18 本新增 8 级大雪怪，超级部队的等级也相应更新。</TimelineRow>
     </TimelineItem>

@@ -68,12 +68,16 @@ canonical: /upgrade/0607-Super-Valkyrie
 |  10  |    350    |    385    |  3400 |     15    |
 |  11  |    375    |    412.5  |  3900 |     16    |
 | 12 | 405 | 445.5 | 4500 | 17 |
+| 13 | 435 | 478.5 | 5100 | 19 |
 
 </UnitTable>
 
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/11/16">
+        <TimelineRow>在 19 本新增 13 级瓦基丽武神，超级部队的等级也相应更新。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2026/04/27">
         <TimelineRow>在 17 本新增 12 级瓦基丽武神，超级部队的等级也相应更新。</TimelineRow>
     </TimelineItem>

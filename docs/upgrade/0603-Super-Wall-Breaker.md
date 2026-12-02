@@ -74,6 +74,7 @@ canonical: /upgrade/0603-Super-Wall-Breaker
 |      12       | 150 / 363 |          363        |         513        |        14520        |        20520        |  525  |     16    |
 |      13       | 160 / 388 |          388        |         548        |        15520        |        21920        |  550  |     17    |
 |      14       | 170 / 413 |          413        |         583        |        16520        |        23320        |  575  |     18    |
+|      15       | 180 / 438 |          438        |         618        |        17520        |        24720        |  600  |     19    |
 
 </UnitTable>
 
@@ -87,6 +88,9 @@ canonical: /upgrade/0603-Super-Wall-Breaker
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/11/16">
+        <TimelineRow>19 本新增 15 级炸弹人，超级部队的等级也相应更新。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2025/11/17">
         <TimelineRow>18 本推出，并在 18 本新增 14 级炸弹人，超级部队的等级也相应更新。</TimelineRow>
     </TimelineItem>

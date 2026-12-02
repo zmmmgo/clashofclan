@@ -27,6 +27,7 @@ canonical: /upgrade/008c-Ruin-Witch
         <UnitImg imgTitle="2 级" imgSrc="Ruin_Witch2.png" />
         <UnitImg imgTitle="3 级" imgSrc="Ruin_Witch3.png" />
         <UnitImg imgTitle="4 级" imgSrc="Ruin_Witch4.png" />
+        <UnitImg imgTitle="5 级" imgSrc="Ruin_Witch5.png" />
     </UnitImgGroup>
 </Panel>
 
@@ -83,7 +84,8 @@ const tableExtraInfo = [
 | 1 | 1 | 10 | 2300 | 25 | 50 | \ | \ | N/A | 16 |
 | 2 | 2 | 10 | 2550 | 26 | 52 | 220k | 11 | 14 | 16 |
 | 3 | 3 | 10 | 2800 | 27 | 54 | 300k | 12 | 15 | 17 |
-| 4 | 4 | 10 | 3050 | 28 | 56 | 380k | 15,12 | 16 | 18 |
+| 4 | 4 | 10 | 3050 | 28 | 56 | 355k | 13 | 16 | 18 |
+| 5 | 5 | 10 | 3300 | 29 | 58 | 435k | 13,12 | 17 | 19 |
 
 </UnitTable>
 
@@ -133,6 +135,7 @@ const tableExtraInfo = [
 |  2  |   270   |   270   |    810    | 3200  |
 |  3  |   300   |   300   |    900    | 3500  |
 |  4  |   330   |   330   |    990    | 3800  |
+|  5  |   360   |   360   |   1080    | 4100  |
 
 </UnitTable>
 </SwitchTabGroup>
@@ -141,6 +144,10 @@ const tableExtraInfo = [
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/11/16">
+        <TimelineRow>在 19 本新增 5 级废墟女巫及对应等级的废墟骑士。</TimelineRow>
+        <TimelineRow>4 级废墟女巫的升级时间和升级费用减少。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2026/10/20">
         <TimelineRow>降低了所有等级废墟骑士的生命值和伤害值（1 级生命值由 3100 降至 2900，伤害由 255 降至 240；4 级生命值由 4000 降至 3800，伤害由 345 降至 330）。</TimelineRow>
         <TimelineRow>废墟骑士的移动速度由 2 格/秒 (16) 降低至 1.75 格/秒 (14)。</TimelineRow>

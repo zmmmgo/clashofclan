@@ -29,6 +29,7 @@ canonical: /upgrade/0012-Meteor-Golem
         <UnitImg imgTitle="1 级" imgSrc="Meteor_Golem1.png" />
         <UnitImg imgTitle="2 级" imgSrc="Meteor_Golem2.png" />
         <UnitImg imgTitle="3 级" imgSrc="Meteor_Golem3.png" />
+        <UnitImg imgTitle="4 级" imgSrc="Meteor_Golem4.png" />
     </UnitImgGroup>
 </Panel>
 
@@ -87,6 +88,7 @@ const tableExtraInfo = [
 | 1 | 480 | 15300 | \ | \ | N/A | 17 |
 | 2 | 530 | 16900 | 20M | 10 | 15 | 17 |
 | 3 | 580 | 18500 | 22M | 11, 12 | 16 | 18 |
+| 4 | 630 | 20000 | 28M | 12, 12 | 17 | 19 |
 
 </UnitTable>
 </SwitchTabGroup>
@@ -129,6 +131,7 @@ const tableExtraInfo = [
 |   1  |   190   |   285   |  7650  |
 |   2  |   210   |   315   |  8450  |
 |   3  |   230   |   345   |  9250  |
+|   4  |   250   |   375   | 10000  |
 
 </UnitTable>
 </SwitchTabGroup>
@@ -137,6 +140,7 @@ const tableExtraInfo = [
 
 <Timeline>
     <TimelineItem date="2026/11/16">
+        <TimelineRow>在 19 本新增 4 级陨石戈仑及小陨石戈仑。</TimelineRow>
         <TimelineRow>2 ~ 3 级陨石戈仑的升级时间和升级费用减少。</TimelineRow>
     </TimelineItem>
     <TimelineItem date="2026/10/20">

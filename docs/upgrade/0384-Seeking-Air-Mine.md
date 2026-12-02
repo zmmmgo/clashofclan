@@ -76,14 +76,17 @@ const tableExtraInfo = [
 | 4 | 2500 | 2.5M | 1,12 | 360 | 13 |
 | 5 | 2800 | 5M | 2 | 509 | 15 |
 | 6 | 3000 | 6.5M | 3 | 623 | 16 |
-| 7 | 3200 | 12M | 5 | 689 | 17 |
-| 8 | 3350 | 19M | 11,12 | 996 | 18 |
+| 7 | 3200 | 7.5M | 4 | 587 | 17 |
+| 8 | 3350 | 11.5M | 7 | 777 | 18 |
 
 </UnitTable>
 
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/11/16">
+        <TimelineRow>7 ~ 8 级搜空地雷的升级时间和升级费用减少。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2026/02/23">
         <TimelineRow>在 18 本推出 8 级搜空地雷。</TimelineRow>
     </TimelineItem>

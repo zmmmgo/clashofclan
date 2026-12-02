@@ -78,14 +78,17 @@ const tableExtraInfo = [
 |   2  |     1    |     8   |  3700  |  3.5M  |     3     |     10      |    13     |
 |   3  |     1    |    10   |  4100  |    5M  |     4     |     10      |    13     |
 |   4  |     1    |    11   |  4500  |    8M  |     7     |     11      |    13     |
-|   5  |     2    |    11   |  4800  |   18M  |    12     |     14      |    16     |
-|   6  |     2    |    12   |  5100  |   27M  |    15     |     16      |    18     |
+|   5  |     2    |    11   |  4800  |  14.5M |    8,12   |     14      |    16     |
+|   6  |     2    |    12   |  5100  |  20.5M |   11,12   |     16      |    18     |
 
 </UnitTable>
 
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/11/16">
+        <TimelineRow>5 ~ 6 级攻城训练营的升级时间和升级费用减少。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2026/04/27">
         <TimelineRow>在 18 本新增 6 级攻城训练营。</TimelineRow>
     </TimelineItem>

@@ -73,13 +73,16 @@ const tableExtraInfo = [
 | 3 | 180 | 270 | 900 | 4000 | 3.5M | 3 | 10 | 12 |
 | 4 | 220 | 330 | 1000 | 4500 | 6.5M | 7 | 11 | 13 |
 | 5 | 260 | 390 | 1100 | 5000 | 10M | 9 | 13 | 15 |
-| 6 | 300 | 450 | 1200 | 5500 | 26M | 13,12 | 16 | 18 |
+| 6 | 300 | 450 | 1200 | 5500 | 18.5M | 10,12 | 16 | 18 |
 
 </UnitTable>
 
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/11/16">
+        <TimelineRow>6 级攻城飞艇的升级时间和升级费用减少。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2026/04/27">
         <TimelineRow>在 18 本新增 6 级攻城飞艇。</TimelineRow>
     </TimelineItem>

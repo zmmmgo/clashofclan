@@ -80,13 +80,16 @@ const tableExtraInfo = [
 | 3 | 510 | 867 | 5400 | 8.5M | 5 | 13 | 15 |
 | 4 | 550 | 935 | 5800 | 10M | 8 | 13 | 15 |
 | 5 | 590 | 1,003 | 6300 | 17M | 9 | 15 | 17 |
-| 6 | 640 | 1,088 | 6900 | 28M | 15,12 | 16 | 18 |
+| 6 | 640 | 1,088 | 6900 | 24.5M | 13 | 16 | 18 |
 
 </UnitTable>
 
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/11/16">
+        <TimelineRow>6 级攻城钻机的升级时间和升级费用减少。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2026/04/27">
         <TimelineRow>在 18 本新增 6 级攻城钻机。</TimelineRow>
     </TimelineItem>

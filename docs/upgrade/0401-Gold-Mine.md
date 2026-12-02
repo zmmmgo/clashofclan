@@ -34,6 +34,7 @@ canonical: /upgrade/0401-Gold-Mine
         <UnitImg imgTitle="15 级" imgSrc="Gold_Mine15.png" />
         <UnitImg imgTitle="16 级" imgSrc="Gold_Mine16.png" />
         <UnitImg imgTitle="17 级" imgSrc="Gold_Mine17.png" />
+        <UnitImg imgTitle="18 级" imgSrc="Gold_Mine18.png" />
     </UnitImgGroup>
 </Panel>
 
@@ -107,10 +108,8 @@ const tableExtraInfo = [
 | 14 | 5600 | 300k | 2, 5, 34 | 800 | 11 | 1180 | 800k | 0, 6 |  | 11 |
 | 15 | 6300 | 350k | 2, 7, 33 | 900 | 11 | 1280 | 1.2M | 0, 10 |  | 12 |
 | 16 | 7000 | 385k | 2, 7 | 1000 | 11 | 1350 | 2M | 1 |  | 14 |
-| 17 | 7560 | 420k | 2, 7, 33 | 1000 | 11 | 1400 | 8M | 2 |  | 16 |
-| ⚡1 | 7857 | 436.5k | 2, 7, 33 | 1000 | 11 | 1400 | 250k | 0, 9, 30 |  | 18 |
-| ⚡2 | 8154 | 453k | 2, 7, 33 | 1000 | 11 | 1400 | 250k | 0, 14, 30 |  | 18 |
-| ⚡3 | 8154 | 453k | 2, 7, 33 | 1000 | 11 | 1450 | 250k | 1 |  | 18 |
+| 17 | 7560 | 420k | 2, 7, 33 | 1000 | 11 | 1400 | 4.2M | 2 |  | 16 |
+| 18 | 8190 | 455k | 2, 7, 33 | 1000 | 11 | 1450 | 8.5M | 3 |  | 18 |
 
 </UnitTable>
 
@@ -119,6 +118,10 @@ const tableExtraInfo = [
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/11/16">
+        <TimelineRow>在 18 本新增 18 级金矿，并移除 17 级金矿的精工充能等级。</TimelineRow>
+        <TimelineRow>17 级金矿的升级费用减少。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2026/10/20">
         <TimelineRow>金矿充能耗时与费用减少。</TimelineRow>
     </TimelineItem>

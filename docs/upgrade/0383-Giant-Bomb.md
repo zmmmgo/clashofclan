@@ -88,14 +88,17 @@ const tableExtraInfo = [
 | 8 | 400 | 4 格 | 2M | 1 |  | 14 |
 | 9 | 425 | 4 格 | 3.2M | 2 |  | 15 |
 | 10 | 450 | 4 格 | 5.5M | 2,12 |  | 16 |
-| 11 | 475 | 4 格 | 10M | 4 |  | 17 |
-| 12 | 490 | 4.2 格 | 17M | 10,12 |  | 18 |
+| 11 | 475 | 4 格 | 7M | 3 |  | 17 |
+| 12 | 490 | 4.2 格 | 9M | 5 |  | 18 |
 
 </UnitTable>
 
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/11/16">
+        <TimelineRow>11 ~ 12 级巨型炸弹的升级时间和升级费用减少。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2026/04/27">
         <TimelineRow>在 18 本新增 12 级巨型炸弹。</TimelineRow>
     </TimelineItem>

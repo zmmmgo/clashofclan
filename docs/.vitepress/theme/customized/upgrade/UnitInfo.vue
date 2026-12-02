@@ -46,7 +46,10 @@ const isKnownLocal = [
     "Ricochet_Cannon5", "Multi-Archer_Tower5", "Spring_Trap14",
     "Town_Hall19", "Gold_Storage20", "Elixir_Storage20",
     "Dark_Elixir_Storage14", "Clan_Castle15", "Laboratory17",
-    "Spell_Factory10", "Hero_Hall13"
+    "Spell_Factory10", "Hero_Hall13",
+    "Meteor_Golem4", "Minion15", "Hog_Rider16", "Golem16", "Witch9",
+    "Lava_Hound9", "Bowler11", "Headhunter5", "Flame_Flinger6",
+    "Air_Bomb14", "Skeleton_Trap6", "Gold_Mine18", "Elixir_Collector18"
 ].some(k => props.folder.includes(k) || props.imgSrc.includes(k));
 
 const imgSrcWebp = isKnownLocal ? localWebp : (isAbsolute ? imgSrcOriginal : linkPrefix + replaceFileExtension(imgSrcOriginal, ".webp"));

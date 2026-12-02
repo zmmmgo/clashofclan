@@ -78,13 +78,16 @@ const tableExtraInfo = [
 | 7 | 156 | 249.6 | 3.5 | 2500 | 200k | 6,12 | \ | 9 | 16 |
 | 8 | 164 | 262.4 | 3.5 | 2600 | 210k | 7 | \ | 9 | 16 |
 | 9 | 172 | 275.6 | 3.5 | 2700 | 220k | 7,12 | \ | 9 | 16 |
-| 10 | 180 | 288 | 4 | 2800 | 230k | 8 | \ | 9 | 16 |
+| 10 | 180 | 288 | 4 | 2800 | 230k | 7,12 | \ | 9 | 16 |
 
 </UnitTable>
 
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/11/16">
+        <TimelineRow>10 级灵狐的升级时间减少。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2025/03/24">
         <TimelineRow>2 ~ 10 级灵狐的升级费用降低。</TimelineRow>
     </TimelineItem>

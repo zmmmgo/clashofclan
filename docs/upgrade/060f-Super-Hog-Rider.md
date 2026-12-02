@@ -65,6 +65,7 @@ canonical: /upgrade/060f-Super-Hog-Rider
 |  13  |    250    |    250    |  2050 |     16    |
 |  14  |    270    |    270    |  2250 |     17    |
 |  15  |    300    |    300    |  2500 |     18    |
+|  16  |    330    |    330    |  2750 |     19    |
 
 </UnitTable>
 </SwitchTabGroup>
@@ -106,6 +107,7 @@ canonical: /upgrade/060f-Super-Hog-Rider
 |  13  |     65    |     65    |  1050 |     16    |
 |  14  |     70    |     70    |  1100 |     17    |
 |  15  |     80    |     80    |  1200 |     18    |
+|  16  |     90    |     90    |  1300 |     19    |
 
 </UnitTable>
 </SwitchTabGroup>
@@ -151,6 +153,7 @@ canonical: /upgrade/060f-Super-Hog-Rider
 |  13  |   250   |   250   |     500     |  750  |     16    |
 |  14  |   270   |   270   |     540     |  800  |     17    |
 |  15  |   300   |   300   |     600     |  900  |     18    |
+|  16  |   330   |   330   |     660     | 1000  |     19    |
 
 </UnitTable>
 </SwitchTabGroup>
@@ -159,6 +162,9 @@ canonical: /upgrade/060f-Super-Hog-Rider
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/11/16">
+        <TimelineRow>19 本新增 16 级野猪骑士，超级部队的等级也相应更新。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2026/10/20">
         <TimelineRow>所有等级超级野猪骑士的生命值提升。</TimelineRow>
     </TimelineItem>

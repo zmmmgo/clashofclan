@@ -19,6 +19,7 @@ canonical: /upgrade/0782-Rage-Gem
 4. 狂暴宝石的效果不能与 [狂暴法术](/upgrade/0102-Rage-Spell) 叠加。如果在光环内使用狂暴法术，则狂暴法术的效果会覆盖狂暴宝石的效果。
 5. 与狂暴法术一样，狂暴宝石的效果对英雄减半，对攻城机器无效。
 6. 与狂暴法术不同的是，狂暴宝石的光环不能提高部队的移动速度和攻击速度。
+7. 狂暴宝石的光环最多可影响总计 260 人口的部队；如果范围内的部队超过该上限，则优先作用于人口占用更高的单位。
 
 <SmallTitle>属性</SmallTitle>
 
@@ -78,6 +79,9 @@ const tableExtraInfo = [
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/11/16">
+        <TimelineRow>狂暴宝石的光环效果现在最多影响 260 人口的部队。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2024/09/09">
         <TimelineRow>1 - 14 级狂暴宝石装备给光环内部队提供的伤害加成比例降低 5%（官方公告曾误写为提升）。</TimelineRow>
     </TimelineItem>

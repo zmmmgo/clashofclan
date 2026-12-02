@@ -88,13 +88,16 @@ const tableExtraInfo = [
 | 1 | 1100 | 4.5M | 0 |  | 17 |
 | 2 | 1200 | 8.5M | 4 | 657 | 17 |
 | 3 | 1300 | 12.5M | 5 | 720 | 17 |
-| 4 | 1400 | 20M | 13 | 1059 | 18 |
+| 4 | 1400 | 14M | 7,12 | 804 | 18 |
 
 </UnitTable>
 
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/11/16">
+        <TimelineRow>4 级终极炸弹的升级时间和升级费用减少。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2026/02/23">
         <TimelineRow>在 18 本推出 4 级终极炸弹。</TimelineRow>
     </TimelineItem>

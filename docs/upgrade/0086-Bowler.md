@@ -26,6 +26,7 @@ canonical: /upgrade/0086-Bowler
         <UnitImg imgTitle="8 级" imgSrc="Bowler8.png" />
         <UnitImg imgTitle="9 级" imgSrc="Bowler9.png" imgHd="Bowler9_hd.png" />
         <UnitImg imgTitle="10 级" imgSrc="Bowler10.png" imgHd="Bowler10_hd.png" />
+        <UnitImg imgTitle="11 级" imgSrc="Bowler11.png" />
     </UnitImgGroup>
 </Panel>
 
@@ -76,18 +77,23 @@ const tableExtraInfo = [
 | 2 | 72 | 158.4 | 375 | 32.5k | 2 | 8 | 10 |
 | 3 | 84 | 184.8 | 420 | 44k | 2,12 | 9 | 11 |
 | 4 | 96 | 211.2 | 470 | 62.5k | 3 | 10 | 12 |
-| 5 | 102 | 224.4 | 505 | 85k | 4 | 11 | 13 |
-| 6 | 108 | 237.6 | 530 | 110k | 6 | 12 | 14 |
+| 5 | 102 | 224.4 | 505 | 75k | 3,12 | 11 | 13 |
+| 6 | 108 | 237.6 | 530 | 100k | 5,12 | 12 | 14 |
 | 7 | 114 | 250.8 | 565 | 145k | 7 | 13 | 15 |
 | 8 | 126 | 277.2 | 600 | 175k | 7,12 | 14 | 16 |
-| 9 | 140 | 308 | 700 | 260k | 10 | 15 | 17 |
-| 10 | 160 | 352 | 860 | 360k | 15 | 16 | 18 |
+| 9 | 140 | 308 | 700 | 205k | 8 | 15 | 17 |
+| 10 | 160 | 352 | 860 | 245k | 9 | 16 | 18 |
+| 11 | 180 | 396 | 1050 | 385k | 11,12 | 17 | 19 |
 
 </UnitTable>
 
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/11/16">
+        <TimelineRow>在 19 本新增 11 级巨石投手。</TimelineRow>
+        <TimelineRow>5、6、9、10 级巨石投手的升级时间和升级费用减少。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2026/04/27">
         <TimelineRow>10 级巨石投手的每秒伤害和生命值增加。</TimelineRow>
     </TimelineItem>

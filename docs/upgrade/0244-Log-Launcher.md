@@ -78,8 +78,8 @@ const tableExtraInfo = [
 | 2 | 160 | 480 | 3000 | 4400 | 3.2M | 3 | 10 | 12 |
 | 3 | 180 | 540 | 3100 | 4800 | 4.5M | 4 | 10 | 12 |
 | 4 | 200 | 600 | 3200 | 5200 | 7.5M | 7 | 11 | 13 |
-| 5 | 220 | 660 | 3400 | 5500 | 18M | 12 | 14 | 16 |
-| 6 | 230 | 690 | 3600 | 5800 | 27M | 15 | 16 | 18 |
+| 5 | 220 | 660 | 3400 | 5500 | 14.5M | 8,12 | 14 | 16 |
+| 6 | 230 | 690 | 3600 | 5800 | 21.5M | 12 | 16 | 18 |
 
 </UnitTable>
 
@@ -88,6 +88,9 @@ const tableExtraInfo = [
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/11/16">
+        <TimelineRow>5 ~ 6 级攻城滚木车的升级时间和升级费用减少。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2026/04/27">
         <TimelineRow>在 18 本新增 6 级攻城滚木车。</TimelineRow>
     </TimelineItem>

@@ -31,6 +31,7 @@ canonical: /upgrade/0080-Minion
         <UnitImg imgTitle="12 级" imgSrc="Minion12.png" />
         <UnitImg imgTitle="13 级" imgSrc="Minion13.png" imgHd="Minion13_hd.png" />
         <UnitImg imgTitle="14 级" imgSrc="Minion14.png" />
+        <UnitImg imgTitle="15 级" imgSrc="Minion15.png" />
     </UnitImgGroup>
 </Panel>
 
@@ -85,18 +86,23 @@ const tableExtraInfo = [
 | 6 | 54 | 54 | 84 | 15k | 1,12 | 8 | 10 |
 | 7 | 58 | 58 | 90 | 31.5k | 1,18 | 9 | 11 |
 | 8 | 62 | 62 | 96 | 47.5k | 2 | 10 | 12 |
-| 9 | 66 | 66 | 102 | 75k | 3 | 11 | 13 |
-| 10 | 70 | 70 | 108 | 100k | 4 | 12 | 14 |
-| 11 | 74 | 74 | 114 | 115k | 4,12 | 13 | 15 |
-| 12 | 78 | 78 | 120 | 160k | 5 | 14 | 16 |
-| 13 | 84 | 84 | 130 | 220k | 9 | 15 | 17 |
-| 14 | 92 | 92 | 140 | 335k | 14 | 16 | 18 |
+| 9 | 66 | 66 | 102 | 60k | 2,12 | 11 | 13 |
+| 10 | 70 | 70 | 108 | 80k | 3,12 | 12 | 14 |
+| 11 | 74 | 74 | 114 | 100k | 4 | 13 | 15 |
+| 12 | 78 | 78 | 120 | 120k | 4,12 | 14 | 16 |
+| 13 | 84 | 84 | 130 | 150k | 6 | 15 | 17 |
+| 14 | 92 | 92 | 140 | 280k | 8,12 | 16 | 18 |
+| 15 | 100 | 100 | 150 | 430k | 12,12 | 17 | 19 |
 
 </UnitTable>
 
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/11/16">
+        <TimelineRow>在 19 本新增 15 级亡灵。</TimelineRow>
+        <TimelineRow>9 ~ 14 级亡灵的升级时间和升级费用减少。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2025/11/17">
         <TimelineRow>18 本推出，并在 18 本新增 14 级亡灵。</TimelineRow>
         <TimelineRow>13 级亡灵的升级时间和升级费用减少。</TimelineRow>

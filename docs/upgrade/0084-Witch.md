@@ -32,6 +32,7 @@ canonical: /upgrade/0084-Witch
         <UnitImg imgTitle="6 级" imgSrc="Witch6.png" />
         <UnitImg imgTitle="7 级" imgSrc="Witch7.png" />
         <UnitImg imgTitle="8 级" imgSrc="Witch8.png" imgHd="Witch8_hd.png" />
+        <UnitImg imgTitle="9 级" imgSrc="Witch9.png" />
     </UnitImgGroup>
 </Panel>
 
@@ -81,9 +82,10 @@ const tableExtraInfo = [
 | 3 | 140 | 98 | 4 | 1 | 10 | 400 | 29k | 3 | 8 | 10 |
 | 4 | 165 | 115.5 | 4 | 1 | 12 | 470 | 45k | 3,12 | 9 | 11 |
 | 5 | 185 | 129.5 | 4 | 1 | 14 | 520 | 62.5k | 4 | 10 | 12 |
-| 6 | 200 | 140 | 4 | 1 | 15 | 540 | 150k | 5,12 | 13 | 15 |
-| 7 | 220 | 154 | 5 | 1 | 16 | 560 | 180k | 7,6 | 14 | 16 |
-| 8 | 260 | 182 | 5 | 2 | 16 | 650 | 355k | 15,12 | 16 | 18 |
+| 6 | 200 | 140 | 4 | 1 | 15 | 540 | 125k | 4,12 | 13 | 15 |
+| 7 | 220 | 154 | 5 | 1 | 16 | 560 | 175k | 7 | 14 | 16 |
+| 8 | 260 | 182 | 5 | 2 | 16 | 650 | 300k | 10 | 16 | 18 |
+| 9 | 300 | 210 | 5 | 2 | 16 | 750 | 460k | 14,12 | 17 | 19 |
 
 </UnitTable>
 

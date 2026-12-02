@@ -74,13 +74,16 @@ const tableExtraInfo = [
 | 3 | 350 | 455 | 6500 | 3.5M | 3 | 10 | 12 |
 | 4 | 400 | 520 | 7000 | 6.5M | 7 | 11 | 13 |
 | 5 | 580 | 754 | 8500 | 10M | 9 | 13 | 15 |
-| 6 | 670 | 871 | 10000 | 26M | 13,12 | 16 | 18 |
+| 6 | 670 | 871 | 10000 | 17.5M | 10 | 16 | 18 |
 
 </UnitTable>
 
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/11/16">
+        <TimelineRow>6 级攻城战车的升级时间和升级费用减少。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2026/01/12">
         <TimelineRow>5 ~ 6 级攻城战车的每秒伤害和生命值增加。</TimelineRow>
     </TimelineItem>

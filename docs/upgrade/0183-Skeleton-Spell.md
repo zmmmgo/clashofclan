@@ -89,13 +89,16 @@ const tableExtraInfo = [
 | 5 | 16 | 40k | 2,12 | 10 | 12 |
 | 6 | 17 | 50k | 3 | 10 | 12 |
 | 7 | 18 | 75k | 4 | 11 | 13 |
-| 8 | 19 | 135k | 6 | 13 | 15 |
+| 8 | 19 | 120k | 5,6 | 13 | 15 |
 
 </UnitTable>
 
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/11/16">
+        <TimelineRow>8 级骷髅法术的升级时间和升级费用减少。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2025/10/06">
         <TimelineRow>4 ~ 8 级骷髅法术的升级时间减少。</TimelineRow>
     </TimelineItem>

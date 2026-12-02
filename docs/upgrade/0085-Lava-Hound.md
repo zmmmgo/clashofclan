@@ -25,6 +25,7 @@ canonical: /upgrade/0085-Lava-Hound
         <UnitImg imgTitle="6 级" imgSrc="Lava_Hound6.png" />
         <UnitImg imgTitle="7 级" imgSrc="Lava_Hound7.png" imgHd="Lava_Hound7_hd.png" />
         <UnitImg imgTitle="8 级" imgSrc="Lava_Hound8.png" imgHd="Lava_Hound8_hd.png" />
+        <UnitImg imgTitle="9 级" imgSrc="Lava_Hound9.png" />
         <UnitImg imgTitle="迷你熔岩猎犬" imgSrc="Lava_Pup.png" />
     </UnitImgGroup>
 </Panel>
@@ -97,16 +98,21 @@ const tableExtraInfo = [
 |  2  |   12  |   24  |       150     |            10 / 9              |  6500 |    14K  |   2     |        7       |       9       |
 |  3  |   14  |   28  |       200     |            12 / 10             |  6800 |  21.5K  |   2,12  |        8       |      10       |
 |  4  |   16  |   32  |       250     |            14 / 11             |  7200 |  42.5K  |   3     |        9       |      11       |
-|  5  |   18  |   36  |       300     |            16 / 12             |  7600 |    60K  |   4     |       10       |      12       |
+|  5  |   18  |   36  |       300     |            16 / 12             |  7600 |    50K  |   3,12  |       10       |      12       |
 |  6  |   20  |   40  |       350     |            18 / 13             |  8000 |    80K  |   7     |       11       |      13       |
-|  7  |   22  |   44  |       400     |            20 / 14             |  8500 |   200K  |   8     |       14       |      16       |
-|  8  |   24  |   48  |       450     |            22 / 15             |  9500 |   345K  |  15, 6  |       16       |      18       |
+|  7  |   22  |   44  |       400     |            20 / 14             |  8500 |   190K  |   7,12  |       14       |      16       |
+|  8  |   24  |   48  |       450     |            22 / 15             |  9500 |   285K  |  10,12  |       16       |      18       |
+|  9  |   26  |   52  |       500     |            24 / 16             | 11000 |   375K  |  11     |       17       |      19       |
 
 </UnitTable>
 
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/11/16">
+        <TimelineRow>在 19 本新增 9 级熔岩猎犬。</TimelineRow>
+        <TimelineRow>5、7、8 级熔岩猎犬的升级时间和升级费用减少。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2026/02/23">
         <TimelineRow>在 18 本新增 8 级熔岩猎犬。</TimelineRow>
     </TimelineItem>

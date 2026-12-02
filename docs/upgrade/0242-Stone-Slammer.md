@@ -81,13 +81,16 @@ const tableExtraInfo = [
 |   3  |       600       |       1500      |     200~400    |  6200  |  3.5M  |   3       |        10       |       12      |
 |   4  |       700       |       1750      |     250~500    |  6500  |  6.5M  |   7       |        11       |       13      |
 |   5  |       750       |       1875      |     300~600    |  6800  |   10M  |   9       |        13       |       15      |
-|   6  |       820       |       2050      |     350~700?   |  7200  |   26M  |   13,12   |        16       |       18      |
+|   6  |       820       |       2050      |     350~700?   |  7200  |  19.5M |   11      |        16       |       18      |
 
 </UnitTable>
 
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/11/16">
+        <TimelineRow>6 级攻城气球的升级时间和升级费用减少。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2026/02/23">
         <TimelineRow>18 本新增 6 级攻城气球。</TimelineRow>
     </TimelineItem>

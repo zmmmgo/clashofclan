@@ -58,12 +58,16 @@ canonical: /upgrade/0606-Super-Archer
 |  12  |    162   |   243   |  645  |     16    |
 |  13  |    166   |   249   |  685  |     17    |
 |  14  |    170   |   255   |  725  |     18    |
+|  15  |    174   |   261   |  765  |     19    |
 
 </UnitTable>
 
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/11/16">
+        <TimelineRow>19 本新增 15 级弓箭手，超级部队的等级也相应更新。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2026/02/23">
         <TimelineRow>18 本新增 14 级弓箭手，超级部队的等级也相应更新。</TimelineRow>
     </TimelineItem>

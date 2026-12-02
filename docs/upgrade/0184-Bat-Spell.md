@@ -87,14 +87,21 @@ const tableExtraInfo = [
 | 4 | 16 | 35k | 2,6 | 9 | 11 |
 | 5 | 21 | 47.5k | 4 | 10 | 12 |
 | 6 | 22 | 140k | 7 | 13 | 15 |
-| 7 | 23 | 220k | 8,12 | 15 | 17 |
-| 8 | 25 | 300k | 13 | 16 | 18 |
+| 7 | 25 | 190k | 7,6 | 15 | 17 |
+| 8 | 27 | 245k | 9,6 | 16 | 18 |
+| 9 | 29 | 415k | 13 | 17 | 19 |
 
 </UnitTable>
+
+注：1 ~ 8 级蝙蝠法术召唤的是 1 级蝙蝠（每秒伤害 30，生命值 20）；9 级蝙蝠法术召唤的是 2 级蝙蝠（每秒伤害 35，每次伤害 70，生命值 50）。
 
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/11/16">
+        <TimelineRow>在 19 本新增 9 级蝙蝠法术（召唤 2 级蝙蝠）。</TimelineRow>
+        <TimelineRow>7 ~ 8 级蝙蝠法术的升级时间和升级费用减少。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2025/11/17">
         <TimelineRow>18 本推出，并在 18 本新增 8 级蝙蝠法术。</TimelineRow>
         <TimelineRow>7 级蝙蝠法术的升级时间和升级费用减少。</TimelineRow>

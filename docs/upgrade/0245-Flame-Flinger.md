@@ -22,6 +22,7 @@ canonical: /upgrade/0245-Flame-Flinger
         <UnitImg imgTitle="3 级" imgSrc="Flame_Flinger3.png" />
         <UnitImg imgTitle="4 级" imgSrc="Flame_Flinger4.png" />
         <UnitImg imgTitle="5 级" imgSrc="Flame_Flinger5.png" />
+        <UnitImg imgTitle="6 级" imgSrc="Flame_Flinger6.png" />
     </UnitImgGroup>
 </Panel>
 
@@ -82,11 +83,12 @@ const tableExtraInfo = [
 
 | 等级 | 每秒伤害 | 每次伤害 |熔岩的<br>最大伤害<sup>④</sup>|最大<br>存活时间<sup>⑤</sup>| 生命值 | 升级花费|  升级时间  |所需<br>实验室等级|所需<br>大本等级|
 | ---- |   ----  |   ----  |             ----            |            ----           |  ----  |   ---  |    ---    |       ----      |      ----     |
-| 1 | 124 | 225 | 80 | 100.00 秒 | 1700 | \ | \ | N/A | 14 |
-| 2 | 137 | 250 | 95 | 105.88 秒 | 1800 | 5.5M | 3 | 10 | 12 |
-| 3 | 151 | 275 | 105 | 111.76 秒 | 1900 | 8M | 4 | 10 | 12 |
-| 4 | 165 | 300 | 120 | 117.64 秒 | 2000 | 10M | 7 | 11 | 13 |
-| 5 | 179 | 325 | 130 | 123.52 秒 | 2100 | 18M | 12 | 14 | 16 |
+| 1 | 126 | 225 | 80 | 100.00 秒 | 1700 | \ | \ | N/A | 14 |
+| 2 | 140 | 250 | 95 | 105.88 秒 | 1800 | 5.5M | 3 | 10 | 12 |
+| 3 | 154 | 275 | 105 | 111.76 秒 | 1900 | 8M | 4 | 10 | 12 |
+| 4 | 168 | 300 | 120 | 117.64 秒 | 2000 | 10M | 7 | 11 | 13 |
+| 5 | 183 | 325 | 130 | 123.52 秒 | 2100 | 14.5M | 8,12 | 14 | 16 |
+| 6 | 210 | 375 | 145 | 129.41 秒 | 2200 | 31M | 15 | 17 | 19 |
 
 </UnitTable>
 
@@ -96,6 +98,10 @@ const tableExtraInfo = [
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/11/16">
+        <TimelineRow>在 19 本新增 6 级攻城烈焰车。</TimelineRow>
+        <TimelineRow>5 级攻城烈焰车的升级时间和升级费用减少。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2025/03/27">
         <TimelineRow>攻城机器的建造时间被取消。</TimelineRow>
     </TimelineItem>

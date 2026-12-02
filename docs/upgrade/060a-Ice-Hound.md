@@ -83,6 +83,7 @@ canonical: /upgrade/060a-Ice-Hound
 |      6      |    15   |    30   |      4.25 秒    |                 12 / 11                 | 10000 |       13      |
 |      7      |    20   |    40   |      4.75 秒    |                 14 / 12                 | 10500 |       16      |
 |      8      |    25   |    50   |      5.25 秒    |                 16 / 13                 | 11500 |       18      |
+|      9      |    30   |    60   |      5.75 秒    |                 18 / 14                 | 12500 |       19      |
 
 </UnitTable>
 
@@ -91,6 +92,9 @@ canonical: /upgrade/060a-Ice-Hound
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/11/16">
+        <TimelineRow>在 19 本新增 9 级熔岩猎犬，超级部队的等级也相应更新。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2026/02/23">
         <TimelineRow>在 18 本新增 8 级熔岩猎犬，超级部队的等级也相应更新。</TimelineRow>
     </TimelineItem>

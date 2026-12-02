@@ -56,8 +56,9 @@ const tableExtraInfo = [
 | 3 | 40 | 20 秒 | 4 格 | 17k | 2 | 8 | 10 |
 | 4 | 46 | 25 秒 | 4 格 | 30k | 3 | 8 | 10 |
 | 5 | 52 | 30 秒 | 4 格 | 38.5k | 4 | 9 | 11 |
-| 6 | 56 | 30 秒 | 4 格 | 200k | 9 | 15 | 17 |
-| 7 | 56 | 30 秒 | 5 格 | 320k | 12,12 | 16 | 18 |
+| 6 | 56 | 30 秒 | 4 格 | 165k | 7,12 | 15 | 17 |
+| 7 | 56 | 30 秒 | 5 格 | 255k | 9,6 | 16 | 18 |
+| 8 | 60 | 30 秒 | 5 格 | 415k | 13 | 17 | 19 |
 
 </UnitTable>
 
@@ -66,6 +67,10 @@ const tableExtraInfo = [
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/11/16">
+        <TimelineRow>在 19 本新增 8 级急速法术。</TimelineRow>
+        <TimelineRow>6 ~ 7 级急速法术的升级时间和升级费用减少。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2025/11/17">
         <TimelineRow>18 本推出，并在 18 本新增 7 级急速法术。</TimelineRow>
         <TimelineRow>6 级急速法术的升级时间减少。</TimelineRow>

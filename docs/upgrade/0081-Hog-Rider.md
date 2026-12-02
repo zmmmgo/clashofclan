@@ -32,6 +32,7 @@ canonical: /upgrade/0081-Hog-Rider
         <UnitImg imgTitle="13 级" imgSrc="Hog_Rider13.png" />
         <UnitImg imgTitle="14 级" imgSrc="Hog_Rider14.png" />
         <UnitImg imgTitle="15 级" imgSrc="Hog_Rider15.png" />
+        <UnitImg imgTitle="16 级" imgSrc="Hog_Rider16.png" />
     </UnitImgGroup>
 </Panel>
 
@@ -84,17 +85,22 @@ const tableExtraInfo = [
 | 8 | 155 | 155 | 870 | 47.5k | 3 | 10 | 12 |
 | 9 | 165 | 165 | 960 | 50k | 3,12 | 10 | 12 |
 | 10 | 176 | 176 | 1050 | 85k | 4 | 11 | 13 |
-| 11 | 187 | 187 | 1150 | 107.5k | 5 | 12 | 14 |
-| 12 | 200 | 200 | 1350 | 125k | 5,12 | 13 | 15 |
-| 13 | 213 | 213 | 1500 | 175k | 6,12 | 14 | 16 |
-| 14 | 225 | 225 | 1600 | 240k | 10 | 15 | 17 |
-| 15 | 250 | 250 | 1950 | 340k | 14,12 | 16 | 18 |
+| 11 | 187 | 187 | 1150 | 95k | 4,12 | 12 | 14 |
+| 12 | 200 | 200 | 1350 | 115k | 5 | 13 | 15 |
+| 13 | 213 | 213 | 1500 | 135k | 5,12 | 14 | 16 |
+| 14 | 225 | 225 | 1600 | 155k | 6,12 | 15 | 17 |
+| 15 | 250 | 250 | 1950 | 285k | 10,12 | 16 | 18 |
+| 16 | 275 | 275 | 2150 | 440k | 13,12 | 17 | 19 |
 
 </UnitTable>
 
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/11/16">
+        <TimelineRow>在 19 本新增 16 级野猪骑士。</TimelineRow>
+        <TimelineRow>11 ~ 15 级野猪骑士的升级时间和升级费用减少。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2026/10/20">
         <TimelineRow>8 ~ 15 级野猪骑士的生命值提升。</TimelineRow>
     </TimelineItem>

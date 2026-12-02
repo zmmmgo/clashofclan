@@ -63,6 +63,7 @@ canonical: /upgrade/0608-Super-Minion
 |      12       |    370    |    370    |  1900 |     16    |
 |      13       |    385    |    385    |  2100 |     17    |
 |      14       |    400    |    400    |  2300 |     18    |
+|      15       |    415    |    415    |  2500 |     19    |
 
 </UnitTable>
 
@@ -71,6 +72,9 @@ canonical: /upgrade/0608-Super-Minion
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/11/16">
+        <TimelineRow>在 19 本新增 15 级亡灵，超级部队的等级也相应更新。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2026/01/28">
         <TimelineRow>超级亡灵的“远程狙杀”技能在进攻时的远距离攻击次数由 7 次改为 8 次，防守时保持 3 次不变。</TimelineRow>
         <TimelineRow>超级亡灵的“远程狙杀”技能的射程由 10 格提升到 10.25 格。</TimelineRow>

@@ -95,6 +95,9 @@ const tableExtraInfo = [
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/11/16">
+        <TimelineRow>调整了凤凰复活英雄的机制：现在无需等英雄完全被击倒并等待延迟，即可直接触发复活。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2025/10/06">
         <TimelineRow>8 级凤凰的升级费用降低。</TimelineRow>
     </TimelineItem>

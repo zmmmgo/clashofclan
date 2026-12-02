@@ -86,16 +86,19 @@ const tableExtraInfo = [
 | 8 | 60 | 500 | 2.5M | 3 |  | 10 |
 | 9 | 65 | 600 | 4.2M | 3,12 |  | 11 |
 | 10 | 70 | 700 | 4.5M | 4 |  | 12 |
-| 11 | 75 | 800 | 7.5M | 5 |  | 13 |
-| 12 | 80 | 850 | 10M | 6 |  | 15 |
-| 13 | 85 | 900 | 17M | 7,12 |  | 17 |
-| 14 | 88 | 950 | 26M | 15 |  | 18 |
+| 11 | 75 | 800 | 7M | 4,12 |  | 13 |
+| 12 | 80 | 850 | 8.5M | 5 |  | 15 |
+| 13 | 85 | 900 | 14.5M | 7 |  | 17 |
+| 14 | 88 | 950 | 24M | 13 |  | 18 |
 
 </UnitTable>
 
 <SmallTitle>更新历史</SmallTitle>
 
 <Timeline>
+    <TimelineItem date="2026/11/16">
+        <TimelineRow>11 ~ 14 级兵营的升级时间和升级费用减少。</TimelineRow>
+    </TimelineItem>
     <TimelineItem date="2025/11/17">
         <TimelineRow>在 18 本新增 14 级兵营。</TimelineRow>
         <TimelineRow>13 级兵营的升级时间和升级费用减少。</TimelineRow>
